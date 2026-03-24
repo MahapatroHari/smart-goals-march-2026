@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+  --background-light: #f7f9fc;
+  --foreground-light: #2c3e50;
+  --primary-light: #3498db;
+  --card-background-light: #ffffff;
+  --border-light: #e0e0e0;
+
+  --background-dark: #2c3e50;
+  --foreground-dark: #f7f9fc;
+  --primary-dark: #2980b9;
+  --card-background-dark: #34495e;
+  --border-dark: #4a6fa5;
+}
+
+[data-theme='light'] {
+  --background: var(--background-light);
+  --foreground: var(--foreground-light);
+  --primary: var(--primary-light);
+  --card-background: var(--card-background-light);
+  --border: var(--border-light);
+}
+
+[data-theme='dark'] {
+  --background: var(--background-dark);
+  --foreground: var(--foreground-dark);
+  --primary: var(--primary-dark);
+  --card-background: var(--card-background-dark);
+  --border: var(--border-dark);
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Poppins', sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

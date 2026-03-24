@@ -1,0 +1,35 @@
+.container {
+    padding: 3rem 2rem;
+    background-color: var(--background);
+    min-height: calc(100vh - 4rem);
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 1.25rem 0.5rem;
+    }
+    .title {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+    }
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+    color: var(--foreground);
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
